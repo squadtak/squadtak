@@ -20,3 +20,4 @@ Here are some ideas to get you started:
 ---
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=squadtak&repo=squadtak%2Fpc110mech&theme=light_github_repocard)](https://github.com/squadtak/pc110mech)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/gist?id=e1ccc459e53275c5761e683f25b99298&disable_animations=true&theme=light_github_repocard)](https://gist.github.com/squadtak/e1ccc459e53275c5761e683f25b99298)
